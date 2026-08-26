@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.hero{
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.background-clip{
+bottom: 200px;
+width: 50%;
+height: 100%;
+min-width: 100%;
+min-height: 100%;
+object-fit: cover; /* Ensures video covers the screen */ 
+ z-index: -1;
+   position: absolute;
+    right:0;
+    left: 0;
+    bottom: 0;
+    z-index: -1;
+}
+
+
+
+@media(min-aspect-ratio:16/10) {
+    .background-clip{
+        width: cover;
+        height: cover;
+    }
+}
+
+
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    text-align:center;
+}
+
+.overlay h1{
+    font-size:60px;
+}
+
+.overlay p{
+    font-size:24px;
+}
+
+.overlay button{
+    padding:15px 35px;
+    border:none;
+    background:#ff5722;
+    color:#fff;
+    font-size:18px;
+    cursor:pointer;
+    border-radius:5px;
+}
+.bg-video{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+    width: 50px;
+    height: 50px;
+    z-index: -1;
+}
+
+.login-box{
+    height: 350px;
+    width: 300px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    color: rgb(24, 17, 17);
+    backdrop-filter: blur(10px);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.login-box h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.input-box input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 16px;
+}
+
+.input-box input::placeholder{
+    color: #fff;
+}
+
+.options a{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}   
+.options  a:hover{
+    background: #ff5722;
+    color: #fff;
+
+}
+
+.login{
+    padding: 15px 35px;
+    border: none;
+    background: #ff5722;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+}

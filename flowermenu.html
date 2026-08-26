@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloosome Product Pages</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style/flowershop.css">
+</head>
+<body>
+
+    <header>
+
+<nav>
+<div class="logo">Bloosomartz</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#product">Products</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+
+<input type="search"><search class="fas fa-search"></search>
+
+
+<i class="fas fa-heart"></i>
+<i class="fas fa-shopping-cart"></i>
+</ul>
+
+<button class="btn" onclick="openCart()">
+            🛒 Cart
+            <span id="cartCount">0</span>
+        </button>
+</div>
+</nav>
+    </header>
+
+
+    <!---Home-->
+  
+        
+        <section id="home">
+              <body background= "images/background.jpg" style="background-repeat: no-repeat;">
+            <h1>BLOOSOM WORLD</h1>
+            <p class="text-center">variety's of flowers of life,That gives Variety's of Perfumes</p>
+            </body>
+        </section>
+
+
+        <!---About-->
+
+        <section id="about">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-6 col-md col-12 p-lg-5 p-2 my-5">
+                        <img src="images/logo.png" class="img-fluid" height="120px" width="120px">
+                    </div>
+                    <div class="col-lg-6 col-md col-12 p-lg-5 p-2 my-5">
+                        <h1>ABOUT  US</h1>
+                        <p>Flowers can express different emotions and meanings.
+Roses are often associated with love, lilies with elegance, sunflowers with happiness,and orchids with beauty and luxury.
+Because of their visual appeal and fragrance, flowers are also popular gifts for birthdays, anniversaries, celebrations, and festivals.
+Our flower shopping page brings together a variety of fresh and attractive flowers in different colors and styles.
+ Customers can explore different flower categories, view products, add their favorite flowers to the shopping cart,
+  and place an order conveniently online.</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!--Product-->
+        <section id="product">
+            <div class="container m-5">
+                <h1 class="text-center my-5">OUR PRODUCTS</h1>
+                <div class="row">
+
+                    <div class="col-lg-4 col-md-4 col-16">
+                          <div class="container">
+<div class="card" style="width:200px; height: 300px;">
+    <img class="card-img-top" src="images/anthuriamfashionplant.jpg" height="140px" width="100px" alt="Card image cap">
+    <div class="card-body">
+    <h5 class="card-title">Anthurium Fashion Plant</h5>
+    <p class="card-text">Nature Makes Fashion   </p>
+    <p>Rs.$20</p>
+  <button onclick="addToCart(1, 'Anthurium Fashion Plant', 20)"
+        class="btn btn-success">
+    Add to cart
+</button>
+</div>
+</div>
+</div>        
+</div>
+
+
+
+ <div class="col-lg-4 col-md-4 col-16">
+                          <div class="container">
+<div class="card" style="width:200px; height: 300px;">
+    <img class="card-img-top" src="images/k.png" height="110px" width="90px" alt="Card image pink rose">
+    <div class="card-body">
+    <h5 class="card-title">Pink Rose Bundle Boque</h5>
+    <p class="card-text">Paneer Rose Nature Beauty  </p>
+    <p>Rs.$20</p>
+   <button onclick="addToCart(2, 'Pink Rose Bundle Boque', 20)"
+        class="btn btn-success">
+    Add to cart
+</button>
+</div>
+</div>
+</div>        
+</div>
+
+
+<div class="col-lg-4 col-md-4 col-16">
+                          <div class="container">
+<div class="card" style="width:200px; height: 300px;">
+    <img class="card-img-top" src="images/orchidboque.jpg" height="120px" width="70px" alt="Card image cap">
+    <div class="card-body">
+    <h5 class="card-title">Pink Daliha <br>Boque</h5>
+    <p class="card-text">Pink Attractive more nature</p>
+    <p>Rs.$20</p>
+  <button onclick="addToCart(3, 'Pink Daliha Boque', 20)"
+        class="btn btn-success">
+    Add to cart
+</button>
+</div>
+</div>
+</div>        
+</div>
+
+
+<div class="col-lg-4 col-md-4 col-16">
+                          <div class="container">
+<div class="card" style="width:200px; height: 300px;">
+    <img class="card-img-top" src="images/roselily.jpg" height="150px" width="70px" alt="Card image cap">
+    <div class="card-body">
+    <h5 class="card-title">Decorative Bowl <br> FAncy Daliha</h5>
+    <p class="card-text">Fashion Make Beauty</p>
+    <p>Rs.$20</p>
+  <button onclick="addToCart(4, 'Decorative Bowl Fancy Daliha', 20)"
+        class="btn btn-success">
+    Add to cart
+</button>
+</div>
+</div>
+</div>        
+</div>
+
+<div class="col-lg-4 col-md-4 col-16">
+                          <div class="container">
+<div class="card" style="width:200px; height: 300px;">
+    <img class="card-img-top" src="images/lily.jpg" height="150px" width="70px" alt="Card image cap">
+    <div class="card-body">
+    <h5 class="card-title">White Daliha Boque</h5>
+    <p class="card-text"> White Colour Of peace  </p>
+    <p>Rs.$20</p>
+   <button onclick="addToCart(5, 'White Daliha Boque', 20)"
+        class="btn btn-success">
+    Add to cart
+</button>
+</div>
+</div>
+</div>        
+</div>
+
+
+<div class="col-lg-4 col-md-4 col-16">
+                          <div class="container">
+<div class="card" style="width:200px; height: 300px;">
+    <img class="card-img-top" src="images/tulip.jpg" height="170px" width="70px" alt="Card image cap">
+    <div class="card-body">
+    <h5 class="card-title">White Tulip Boque</h5>
+    <p class="card-text">White Symbol of Peace  </p>
+    <p>Rs.$20</p>
+    <button onclick="addToCart(6, 'White Tulip Boque', 20)" class="btn btn-success">Add to cart</button>
+</div>
+</div>
+</div>        
+</div>
+
+
+<div class="col-lg-4 col-md-4 col-16">
+                          <div class="container">
+<div class="card" style="width:200px; height: 300px;">
+    <img class="card-img-top" src="images/mr.png" height="120px" width="80px" alt="Card image cap">
+    <div class="card-body">
+    <h5 class="card-title">Perfume Rose Boque</h5>
+    <p class="card-text">Paneer Rose Nature Beauty  </p>
+    <p>Rs.$20</p>
+    <button onclick="addToCart(7, 'Perfume Rose Boque', 20)" class="btn btn-success">Add to cart</button>
+</div>
+</div>
+</div>        
+</div>
+
+
+<div class="col-lg-4 col-md-4 col-16">
+                          <div class="container">
+<div class="card" style="width:200px; height: 300px;">
+    <img class="card-img-top" src="images/bristolfancyplant.jpg" height="120px" width="70px" alt="Card image cap">
+    <div class="card-body">
+    <h5 class="card-title">Bristol Fancy <br> Plant</h5>
+    <p class="card-text">Nature Atrracts More Decorative</p>
+    <p>Rs.$20</p>
+    <button onclick="addToCart(8, 'Bristol Fancy Plant', 20)" class="btn btn-success">Add to cart</button>
+</div>
+</div>
+</div>        
+</div>
+
+
+<div class="col-lg-4 col-md-4 col-16">
+                          <div class="container">
+<div class="card" style="width:200px; height: 300px;">
+    <img class="card-img-top" src="images/anthuristicfashionplant.jpg" height="150px" width="70px" alt="Card image cap">
+    <div class="card-body">
+    <h5 class="card-title">Anthurium Fashion Plant</h5>
+    <p class="card-text">Nature Makes Fashion   </p>
+    <p style="font-size: 10px;">Rs.$20</p>
+    <button onclick="addToCart(9, 'Anthurium Fashion Plant', 20)" class="btn btn-success">Add to cart</button>
+</div>
+</div>        
+</div>
+
+
+                </div>
+
+        </section>
+
+
+        <!--Contact-->
+
+<section id="contact">
+    <div class="container">
+        <div class="col-lg-6 col-md-6 col-12">
+            <img src="images/athapoo.jpg" alt=""  height="200px" width="450px">
+        </div>
+        <div class="message" style="position: relative; margin-left: 700px; margin-top: -210px;">
+            <h3>CONTACT US</h3>
+            <p class="message1">Have any questions? Feel free to reach out to us!</p>
+            <form>
+                <input type="text" class="form-control" placeholder="Enter your name" required>
+                <input type="text" class="form-control" placeholder="Enter your email" required>
+                <textarea class="form-control" placeholder="Enter your message"></textarea>
+                <button type="submit" class="btn btn-success">Send Message</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+
+
+
+<footer>Copyrights @frontendforever 2026</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- CART POPUP -->
+
+<div id="cartBox" class="cart-box">
+
+    <div class="cart-header">
+
+        <h2>🛒 My Cart</h2>
+
+        <button onclick="closeCart()">
+            ✖
+        </button>
+
+    </div>
+
+
+    <div id="cartItems">
+
+        <p>Your cart is empty</p>
+
+    </div>
+
+
+    <div class="cart-footer">
+
+        <h3>
+            Total:
+            ₹<span id="cartTotal">0</span>
+        </h3>
+
+        <button onclick="checkout()" class="btn btn-success">
+            Checkout
+        </button>
+
+    </div>
+
+</div>
+<script src="flower.js"></script>
+
+    </body>
+
+</html>
